@@ -68,5 +68,5 @@ jupyter lab
 ## Grupo e declaração de uso de IA
 
 - **Integrantes:** Gabrielle Santana, Jhonatan, Marcos e Tiago.
-- **Uso de IA:** utilizamos inteligência artificial para a **organização dos comentários explicando o funcionamento do código** no notebook e para a **revisão do código dos itens da Etapa 1**.
+- **Uso de IA:** utilizamos inteligência artificial para a **organização dos comentários explicando o funcionamento do código** no notebook e para a **revisão do código dos itens da Etapa 1**. Também usamos IA para **consolidar e juntar os notebooks 01 e 02 do grupo** em um único notebook de entrega, [`entrega_final_data_mining.ipynb`](notebooks/entrega_final_data_mining.ipynb).
 
