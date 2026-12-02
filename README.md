@@ -68,5 +68,5 @@ jupyter lab
 ## Grupo e declaração de uso de IA
 
 - **Integrantes:** Gabrielle Santana, Jhonatan, Marcos e Tiago.
-- **Uso de IA:** utilizamos inteligência artificial para a **organização dos comentários explicando o funcionamento do código** no notebook e para a **revisão do código dos itens da Etapa 1**. Também usamos IA para **consolidar e juntar os notebooks 01 e 02 do grupo** em um único notebook de entrega, [`entrega_final_data_mining.ipynb`](notebooks/entrega_final_data_mining.ipynb).
+- **Uso de IA:** utilizamos inteligência artificial para a **organização dos comentários explicando o funcionamento do código** no notebook e para a **revisão do código dos itens da Etapa 1**. Também usamos IA para **consolidar e juntar os notebooks 01 e 02 do grupo** em um único notebook de entrega, [`entrega_final_data_mining.ipynb`](notebooks/entrega_final_data_mining.ipynb). Depois da apresentação, a IA também ajudou a implementar e medir as melhorias pedidas pelo professor: limpeza v2 (nomes, datas, números e caracteres especiais), mais stopwords, retirada do "não" sozinho depois dos bigramas, teste com as sementes 1 e 3 e teste com mais 5 mil avaliações na proporção real.
 
